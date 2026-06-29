@@ -1,0 +1,4 @@
+#file rulff
+[tool.ruff]
+line_length=79
+select=["E","F","I"]
